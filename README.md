@@ -10,7 +10,7 @@ Core R functions for sparse sufficient dimension reduction with block-missing pr
 | `phd_estimators.R` | Builds matrix pairs for PHD and residual-based PHD under different missing-data approaches. |
 | `save_estimators.R` | Builds matrix pairs for SAVE under different missing-data approaches. |
 | `sir_estimators.R` | Builds matrix pairs for SIR under block-missing data. |
-| `sparse_dr_solver.R` | Implements [Li's (2007) penalized sparse dimension-reduction algorithm](https://doi.org/10.1093/biomet/asm044) using a method-specific matrix pair. |
+| `sparse_dr_solver.R` | Implements a sparse dimension-reduction solver for method-specific matrix pairs. |
 | `tuning.R` | Searches estimator and penalty parameters using validation prediction error. |
 
 The SIR, SAVE, and PHD estimator files include competing complete-case, available-case, and imputation-based approaches alongside the proposed shrinkage estimators.
