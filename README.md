@@ -4,12 +4,12 @@ Core R functions for sparse sufficient dimension reduction with block-missing pr
 
 | File | Purpose |
 | --- | --- |
-| `estimation_helpers.R` | Creates response slices and estimate matrices used to construct method-specific kernels. |
+| `estimation_helpers.R` | Creates response slices and matrices used to construct method-specific kernels. |
 | `evaluation.R` | Measures subspace and loading recovery and computes nearest-neighbor prediction error used for tuning |
 | `fitting.R` | Tunes and refits a method, and runs one simulation replication. |
 | `phd_estimators.R` | Builds matrix pairs for y-based and residual-based PHD under different missing-data approaches. |
 | `save_estimators.R` | Builds matrix pairs for SAVE under different missing-data approaches. |
-| `sir_estimators.R` | Builds matrix pairs for SIR underdifferent missing-data approaches. |
+| `sir_estimators.R` | Builds matrix pairs for SIR under different missing-data approaches. |
 | `sparse_dr_solver.R` | Implements a sparse dimension-reduction solver for method-specific matrix pairs. |
 | `tuning.R` | Selects regularization and penalty parameters using validation prediction error. |
 
